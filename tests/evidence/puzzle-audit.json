@@ -1,0 +1,516 @@
+{
+  "generatedAt": "2026-07-23T15:02:22.796Z",
+  "tiers": {
+    "1": [
+      {
+        "tier": 1,
+        "level": 1,
+        "grid": 4,
+        "targetHoles": 7,
+        "actualHoles": 7,
+        "given": 9,
+        "unique": true,
+        "id": "1-1-20340733"
+      },
+      {
+        "tier": 1,
+        "level": 2,
+        "grid": 4,
+        "targetHoles": 7,
+        "actualHoles": 7,
+        "given": 9,
+        "unique": true,
+        "id": "1-2-20340740"
+      },
+      {
+        "tier": 1,
+        "level": 3,
+        "grid": 4,
+        "targetHoles": 7,
+        "actualHoles": 7,
+        "given": 9,
+        "unique": true,
+        "id": "1-3-20340747"
+      },
+      {
+        "tier": 1,
+        "level": 4,
+        "grid": 4,
+        "targetHoles": 8,
+        "actualHoles": 8,
+        "given": 8,
+        "unique": true,
+        "id": "1-4-20340754"
+      },
+      {
+        "tier": 1,
+        "level": 5,
+        "grid": 4,
+        "targetHoles": 8,
+        "actualHoles": 8,
+        "given": 8,
+        "unique": true,
+        "id": "1-5-20340761"
+      },
+      {
+        "tier": 1,
+        "level": 6,
+        "grid": 4,
+        "targetHoles": 8,
+        "actualHoles": 8,
+        "given": 8,
+        "unique": true,
+        "id": "1-6-20340768"
+      },
+      {
+        "tier": 1,
+        "level": 7,
+        "grid": 4,
+        "targetHoles": 8,
+        "actualHoles": 8,
+        "given": 8,
+        "unique": true,
+        "id": "1-7-20340775"
+      },
+      {
+        "tier": 1,
+        "level": 8,
+        "grid": 4,
+        "targetHoles": 8,
+        "actualHoles": 8,
+        "given": 8,
+        "unique": true,
+        "id": "1-8-20340782"
+      },
+      {
+        "tier": 1,
+        "level": 9,
+        "grid": 4,
+        "targetHoles": 8,
+        "actualHoles": 8,
+        "given": 8,
+        "unique": true,
+        "id": "1-9-20340789"
+      },
+      {
+        "tier": 1,
+        "level": 10,
+        "grid": 4,
+        "targetHoles": 8,
+        "actualHoles": 8,
+        "given": 8,
+        "unique": true,
+        "id": "1-10-20340796"
+      },
+      {
+        "tier": 1,
+        "level": 11,
+        "grid": 4,
+        "targetHoles": 8,
+        "actualHoles": 8,
+        "given": 8,
+        "unique": true,
+        "id": "1-11-20340803"
+      },
+      {
+        "tier": 1,
+        "level": 12,
+        "grid": 4,
+        "targetHoles": 8,
+        "actualHoles": 8,
+        "given": 8,
+        "unique": true,
+        "id": "1-12-20340810"
+      }
+    ],
+    "2": [
+      {
+        "tier": 2,
+        "level": 1,
+        "grid": 4,
+        "targetHoles": 8,
+        "actualHoles": 8,
+        "given": 8,
+        "unique": true,
+        "id": "2-1-20440736"
+      },
+      {
+        "tier": 2,
+        "level": 2,
+        "grid": 4,
+        "targetHoles": 8,
+        "actualHoles": 8,
+        "given": 8,
+        "unique": true,
+        "id": "2-2-20440743"
+      },
+      {
+        "tier": 2,
+        "level": 3,
+        "grid": 4,
+        "targetHoles": 8,
+        "actualHoles": 8,
+        "given": 8,
+        "unique": true,
+        "id": "2-3-20440750"
+      },
+      {
+        "tier": 2,
+        "level": 4,
+        "grid": 4,
+        "targetHoles": 8,
+        "actualHoles": 8,
+        "given": 8,
+        "unique": true,
+        "id": "2-4-20440757"
+      },
+      {
+        "tier": 2,
+        "level": 5,
+        "grid": 4,
+        "targetHoles": 8,
+        "actualHoles": 8,
+        "given": 8,
+        "unique": true,
+        "id": "2-5-20440764"
+      },
+      {
+        "tier": 2,
+        "level": 6,
+        "grid": 4,
+        "targetHoles": 9,
+        "actualHoles": 9,
+        "given": 7,
+        "unique": true,
+        "id": "2-6-20440771"
+      },
+      {
+        "tier": 2,
+        "level": 7,
+        "grid": 6,
+        "targetHoles": 18,
+        "actualHoles": 18,
+        "given": 18,
+        "unique": true,
+        "id": "2-7-20440778"
+      },
+      {
+        "tier": 2,
+        "level": 8,
+        "grid": 6,
+        "targetHoles": 18,
+        "actualHoles": 18,
+        "given": 18,
+        "unique": true,
+        "id": "2-8-20440785"
+      },
+      {
+        "tier": 2,
+        "level": 9,
+        "grid": 6,
+        "targetHoles": 18,
+        "actualHoles": 18,
+        "given": 18,
+        "unique": true,
+        "id": "2-9-20440792"
+      },
+      {
+        "tier": 2,
+        "level": 10,
+        "grid": 6,
+        "targetHoles": 18,
+        "actualHoles": 18,
+        "given": 18,
+        "unique": true,
+        "id": "2-10-20440799"
+      },
+      {
+        "tier": 2,
+        "level": 11,
+        "grid": 6,
+        "targetHoles": 18,
+        "actualHoles": 18,
+        "given": 18,
+        "unique": true,
+        "id": "2-11-20440806"
+      },
+      {
+        "tier": 2,
+        "level": 12,
+        "grid": 6,
+        "targetHoles": 18,
+        "actualHoles": 18,
+        "given": 18,
+        "unique": true,
+        "id": "2-12-20440813"
+      }
+    ],
+    "3": [
+      {
+        "tier": 3,
+        "level": 1,
+        "grid": 6,
+        "targetHoles": 20,
+        "actualHoles": 20,
+        "given": 16,
+        "unique": true,
+        "id": "3-1-20540739"
+      },
+      {
+        "tier": 3,
+        "level": 2,
+        "grid": 6,
+        "targetHoles": 20,
+        "actualHoles": 20,
+        "given": 16,
+        "unique": true,
+        "id": "3-2-20540746"
+      },
+      {
+        "tier": 3,
+        "level": 3,
+        "grid": 6,
+        "targetHoles": 20,
+        "actualHoles": 20,
+        "given": 16,
+        "unique": true,
+        "id": "3-3-20540753"
+      },
+      {
+        "tier": 3,
+        "level": 4,
+        "grid": 6,
+        "targetHoles": 20,
+        "actualHoles": 20,
+        "given": 16,
+        "unique": true,
+        "id": "3-4-20540760"
+      },
+      {
+        "tier": 3,
+        "level": 5,
+        "grid": 6,
+        "targetHoles": 20,
+        "actualHoles": 20,
+        "given": 16,
+        "unique": true,
+        "id": "3-5-20540767"
+      },
+      {
+        "tier": 3,
+        "level": 6,
+        "grid": 6,
+        "targetHoles": 20,
+        "actualHoles": 20,
+        "given": 16,
+        "unique": true,
+        "id": "3-6-20540774"
+      },
+      {
+        "tier": 3,
+        "level": 7,
+        "grid": 9,
+        "targetHoles": 45,
+        "actualHoles": 45,
+        "given": 36,
+        "unique": true,
+        "id": "3-7-20540781"
+      },
+      {
+        "tier": 3,
+        "level": 8,
+        "grid": 9,
+        "targetHoles": 46,
+        "actualHoles": 46,
+        "given": 35,
+        "unique": true,
+        "id": "3-8-20540788"
+      },
+      {
+        "tier": 3,
+        "level": 9,
+        "grid": 9,
+        "targetHoles": 47,
+        "actualHoles": 47,
+        "given": 34,
+        "unique": true,
+        "id": "3-9-20540795"
+      },
+      {
+        "tier": 3,
+        "level": 10,
+        "grid": 9,
+        "targetHoles": 48,
+        "actualHoles": 48,
+        "given": 33,
+        "unique": true,
+        "id": "3-10-20540802"
+      },
+      {
+        "tier": 3,
+        "level": 11,
+        "grid": 9,
+        "targetHoles": 49,
+        "actualHoles": 49,
+        "given": 32,
+        "unique": true,
+        "id": "3-11-20540809"
+      },
+      {
+        "tier": 3,
+        "level": 12,
+        "grid": 9,
+        "targetHoles": 49,
+        "actualHoles": 49,
+        "given": 32,
+        "unique": true,
+        "id": "3-12-20540816"
+      }
+    ],
+    "4": [
+      {
+        "tier": 4,
+        "level": 1,
+        "grid": 9,
+        "targetHoles": 53,
+        "actualHoles": 53,
+        "given": 28,
+        "unique": true,
+        "id": "4-1-20640742"
+      },
+      {
+        "tier": 4,
+        "level": 2,
+        "grid": 9,
+        "targetHoles": 54,
+        "actualHoles": 54,
+        "given": 27,
+        "unique": true,
+        "id": "4-2-20640749"
+      },
+      {
+        "tier": 4,
+        "level": 3,
+        "grid": 9,
+        "targetHoles": 55,
+        "actualHoles": 55,
+        "given": 26,
+        "unique": true,
+        "id": "4-3-20640756"
+      },
+      {
+        "tier": 4,
+        "level": 4,
+        "grid": 9,
+        "targetHoles": 56,
+        "actualHoles": 56,
+        "given": 25,
+        "unique": true,
+        "id": "4-4-20640763"
+      },
+      {
+        "tier": 4,
+        "level": 5,
+        "grid": 9,
+        "targetHoles": 57,
+        "actualHoles": 55,
+        "given": 26,
+        "unique": true,
+        "id": "4-5-20640770"
+      },
+      {
+        "tier": 4,
+        "level": 6,
+        "grid": 9,
+        "targetHoles": 57,
+        "actualHoles": 56,
+        "given": 25,
+        "unique": true,
+        "id": "4-6-20640777"
+      },
+      {
+        "tier": 4,
+        "level": 7,
+        "grid": 9,
+        "targetHoles": 57,
+        "actualHoles": 56,
+        "given": 25,
+        "unique": true,
+        "id": "4-7-20640784"
+      },
+      {
+        "tier": 4,
+        "level": 8,
+        "grid": 9,
+        "targetHoles": 57,
+        "actualHoles": 56,
+        "given": 25,
+        "unique": true,
+        "id": "4-8-20640791"
+      },
+      {
+        "tier": 4,
+        "level": 9,
+        "grid": 9,
+        "targetHoles": 57,
+        "actualHoles": 55,
+        "given": 26,
+        "unique": true,
+        "id": "4-9-20640798"
+      },
+      {
+        "tier": 4,
+        "level": 10,
+        "grid": 9,
+        "targetHoles": 57,
+        "actualHoles": 56,
+        "given": 25,
+        "unique": true,
+        "id": "4-10-20640805"
+      },
+      {
+        "tier": 4,
+        "level": 11,
+        "grid": 9,
+        "targetHoles": 57,
+        "actualHoles": 55,
+        "given": 26,
+        "unique": true,
+        "id": "4-11-20640812"
+      },
+      {
+        "tier": 4,
+        "level": 12,
+        "grid": 9,
+        "targetHoles": 57,
+        "actualHoles": 56,
+        "given": 25,
+        "unique": true,
+        "id": "4-12-20640819"
+      }
+    ]
+  },
+  "issues": {
+    "microIncrement": [
+      {
+        "tier": 1,
+        "fromLevel": 3,
+        "holes": [
+          7,
+          8
+        ],
+        "grid": 4
+      },
+      {
+        "tier": 2,
+        "fromLevel": 5,
+        "holes": [
+          8,
+          9
+        ],
+        "grid": 4
+      }
+    ],
+    "givenFloor": []
+  }
+}

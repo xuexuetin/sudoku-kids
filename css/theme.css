@@ -1,0 +1,45 @@
+/* css/theme.css — 6 套主题皮肤（主题=皮肤层，控制清单 #3）。
+   仅映射显示变量；绝不改答案/难度/校验。--conflict 不在此覆盖（控制清单 #14）。 */
+
+/* 动物乐园（默认暖橙） */
+body[data-theme="animal"] {
+  --bg: #FFF7EF; --text: #3A3A4A; --text-soft: #A08E7E;
+  --card: #FFFFFF; --primary: #FF8A5B; --line: #F0E2D4;
+  --given-bg: #FFF1E2; --correct-bg: #E7F8E8; --shadow: 0 6px 18px rgba(255,138,91,.18);
+}
+
+/* 水果世界（明黄绿） */
+body[data-theme="fruit"] {
+  --bg: #FFFBE9; --text: #4A3B1E; --text-soft: #B09043;
+  --card: #FFFFFF; --primary: #FFB13B; --line: #F3E6C2;
+  --given-bg: #FFF6DC; --correct-bg: #EAF7D8; --shadow: 0 6px 18px rgba(255,177,59,.20);
+}
+
+/* 交通工具（清爽蓝） */
+body[data-theme="vehicle"] {
+  --bg: #EAF4FF; --text: #243A4A; --text-soft: #6E8BA0;
+  --card: #FFFFFF; --primary: #4FA8FF; --line: #D6E8FB;
+  --given-bg: #E4F1FF; --correct-bg: #E2F7EC; --shadow: 0 6px 18px rgba(79,168,255,.20);
+}
+
+/* 超级英雄（活力红） */
+body[data-theme="hero"] {
+  --bg: #FFF0EE; --text: #3A2230; --text-soft: #A06A78;
+  --card: #FFFFFF; --primary: #FF6B6B; --line: #F7D9D9;
+  --given-bg: #FFE9E9; --correct-bg: #E7F8E8; --shadow: 0 6px 18px rgba(255,107,107,.20);
+}
+
+/* 魔法学院（深色底 + 白符，资产规格：深色底白符） */
+body[data-theme="magic"] {
+  --bg: #241D44; --text: #F3EEFF; --text-soft: #B9AEE6;
+  --card: #342B66; --primary: #B388FF; --line: #4A3F86;
+  --given-bg: #463A86; --correct-bg: #2E5A3A; --shadow: 0 6px 18px rgba(179,136,255,.28);
+  --success: #7BE08A;
+}
+
+/* 数字（冷静紫蓝） */
+body[data-theme="number"] {
+  --bg: #F4F6FB; --text: #2E3357; --text-soft: #8A90B5;
+  --card: #FFFFFF; --primary: #6C7BFF; --line: #E2E6F5;
+  --given-bg: #EEF0FF; --correct-bg: #E6F7EA; --shadow: 0 6px 18px rgba(108,123,255,.20);
+}

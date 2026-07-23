@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="数独小达人">
+  <rect width="512" height="512" rx="112" fill="#FFF7EF"/>
+  <rect x="96" y="96" width="320" height="320" rx="36" fill="#FF8A5B"/>
+  <g fill="#FFFFFF">
+    <rect x="128" y="128" width="110" height="110" rx="20"/>
+    <rect x="274" y="128" width="110" height="110" rx="20"/>
+    <rect x="128" y="274" width="110" height="110" rx="20"/>
+    <rect x="274" y="274" width="110" height="110" rx="20"/>
+  </g>
+  <g fill="#FFC93C">
+    <circle cx="183" cy="183" r="22"/>
+    <circle cx="329" cy="183" r="22"/>
+    <circle cx="183" cy="329" r="22"/>
+  </g>
+  <path d="M329 300l14 30 32 3-24 22 7 32-29-17-29 17 7-32-24-22 32-3z" fill="#FFC93C"/>
+</svg>

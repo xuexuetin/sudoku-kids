@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1, user-scalable=no" />
+  <meta name="theme-color" content="#FFF7EF" />
+  <meta name="description" content="数独小达人 — 给小朋友的零挫败数独游戏（H5/PWA）" />
+  <title>数独小达人</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" href="icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="icon.svg" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/theme.css" />
+  <link rel="stylesheet" href="css/components.css" />
+</head>
+<body data-theme="animal">
+  <div id="app">
+    <main id="screen" aria-live="polite"></main>
+  </div>
+  <script type="module" src="js/main.js"></script>
+  <script>
+    // PWA：注册 Service Worker（skipWaiting + clients.claim，静默刷新策略由 sw.js 实现）。
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', function () {
+        navigator.serviceWorker.register('sw.js').catch(function () { /* 离线兜底：无 SW 也能玩 */ });
+      });
+    }
+  </script>
+</body>
+</html>

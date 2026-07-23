@@ -1,0 +1,87 @@
+/* css/components.css — 首页 / 选关 / 对局头 / 成长树 / 皮肤切换 等组件细节。 */
+
+/* ---------- 首页 ---------- */
+.screen.home { align-items: stretch; }
+.home-hero { text-align: center; padding: calc(var(--rpx) * 10) 0; }
+.mascot { font-size: calc(var(--rpx) * 110); line-height: 1; }
+.title { font-size: calc(var(--rpx) * 64); margin: calc(var(--rpx) * 6) 0; color: var(--primary); letter-spacing: 2px; }
+.subtitle { color: var(--text-soft); font-size: calc(var(--rpx) * 30); margin: 0; }
+
+.growth-card {
+  display: flex; align-items: center; gap: calc(var(--rpx) * 24);
+  background: var(--card); border-radius: var(--radius); padding: calc(var(--rpx) * 20);
+  box-shadow: var(--shadow);
+}
+.growth-svg { width: calc(var(--rpx) * 200); flex: 0 0 auto; }
+.growth-svg .growth-tree { width: 100%; height: auto; }
+.growth-info { display: flex; flex-direction: column; gap: calc(var(--rpx) * 8); }
+.stage-name { font-size: calc(var(--rpx) * 34); font-weight: 700; }
+.stars-total { font-size: calc(var(--rpx) * 40); color: #E0A21E; font-weight: 800; }
+
+.section-title { font-size: calc(var(--rpx) * 32); font-weight: 700; color: var(--text); margin-top: calc(var(--rpx) * 8); }
+
+.theme-switcher { display: grid; grid-template-columns: repeat(3, 1fr); gap: calc(var(--rpx) * 14); }
+.theme-chip {
+  display: flex; flex-direction: column; align-items: center; gap: calc(var(--rpx) * 4);
+  border: 3px solid transparent; border-radius: calc(var(--rpx) * 18);
+  background: var(--card); padding: calc(var(--rpx) * 16); cursor: pointer; box-shadow: var(--shadow);
+}
+.theme-chip.active { border-color: var(--primary); }
+.theme-emoji { font-size: calc(var(--rpx) * 50); }
+.theme-label { font-size: calc(var(--rpx) * 24); color: var(--text); }
+
+.settings { display: flex; flex-direction: column; gap: calc(var(--rpx) * 14); }
+.toggle-row {
+  display: flex; align-items: center; justify-content: space-between;
+  background: var(--card); border-radius: calc(var(--rpx) * 16); padding: calc(var(--rpx) * 18) calc(var(--rpx) * 24);
+  box-shadow: var(--shadow); font-size: calc(var(--rpx) * 30);
+}
+.toggle-row input { width: calc(var(--rpx) * 48); height: calc(var(--rpx) * 48); accent-color: var(--primary); }
+
+/* ---------- 选关 ---------- */
+.select-head, .play-head {
+  display: flex; align-items: center; gap: calc(var(--rpx) * 16);
+  background: var(--card); border-radius: var(--radius); padding: calc(var(--rpx) * 14) calc(var(--rpx) * 18);
+  box-shadow: var(--shadow);
+}
+.select-head h2, .play-title { flex: 1; margin: 0; }
+.play-title { display: flex; flex-direction: column; }
+.tier-name { font-size: calc(var(--rpx) * 34); font-weight: 800; }
+.lv-label { font-size: calc(var(--rpx) * 24); color: var(--text-soft); }
+.head-stars { font-weight: 800; color: #E0A21E; font-size: calc(var(--rpx) * 32); }
+
+.tier-card {
+  background: var(--card); border-radius: var(--radius); padding: calc(var(--rpx) * 20);
+  box-shadow: var(--shadow); position: relative;
+}
+.tier-card.locked { opacity: .72; }
+.tier-head { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: calc(var(--rpx) * 14); }
+.tier-head h3 { margin: 0; font-size: calc(var(--rpx) * 36); }
+.tier-progress { color: var(--text-soft); font-size: calc(var(--rpx) * 24); }
+
+.levels { display: grid; grid-template-columns: repeat(6, 1fr); gap: calc(var(--rpx) * 12); }
+.level-chip {
+  aspect-ratio: 1 / 1; border: none; border-radius: calc(var(--rpx) * 16);
+  background: var(--given-bg); color: var(--text); font-size: calc(var(--rpx) * 32); font-weight: 800;
+  cursor: pointer; display: flex; flex-direction: column; align-items: center; justify-content: center;
+  position: relative;
+}
+.level-chip.cleared { background: var(--correct-bg); }
+.level-chip:disabled { cursor: not-allowed; opacity: .55; }
+.lv-star { font-size: calc(var(--rpx) * 18); color: #E0A21E; height: calc(var(--rpx) * 18); }
+.lock-badge {
+  margin-top: calc(var(--rpx) * 12); font-size: calc(var(--rpx) * 26); color: var(--text-soft);
+  text-align: center;
+}
+
+/* ---------- 成长树 SVG 配色（固定，随主题协调）---------- */
+.gt-soil { fill: #C9A36A; }
+.gt-trunk { fill: #9C6B3F; }
+.gt-leaf { fill: #5FD068; }
+.gt-seed { fill: #B07A3C; }
+.gt-fruit { fill: #FF7A59; }
+
+/* ---------- 皮肤弹层 ---------- */
+.picker-card { width: min(86vw, 460px); }
+.picker-card h3 { font-size: calc(var(--rpx) * 38); margin: 0 0 calc(var(--rpx) * 18); }
+.picker-card .theme-switcher { margin-bottom: calc(var(--rpx) * 18); }

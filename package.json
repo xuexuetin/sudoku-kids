@@ -1,0 +1,11 @@
+{
+  "name": "sudoku-kids",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "数独小达人 H5/PWA — 零构建原生 JS。type:module 让 Node 将 js/core/*.js 视为 ESM，与浏览器一致（无额外依赖）。",
+  "scripts": {
+    "test": "node --test \"tests/**/*.test.mjs\"",
+    "verify": "node tests/evidence/verify-unique.mjs"
+  }
+}
